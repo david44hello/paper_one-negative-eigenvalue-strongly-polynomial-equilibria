@@ -50,17 +50,24 @@
 \DeclareMathOperator{\LCP}{LCP}
 
 \title[One Negative Eigenvalue Equilibria Are Strongly Polynomial]{One Negative Eigenvalue Yields Strongly Polynomial Equilibrium Computation, While Two Are PPAD-Complete}
-\author[Dave Goel]{Dave Goel\\[6pt]\normalfont\footnotesize\NoCaseChange{First version: December 13, 2026. This version: December 13, 2026.}}
+\author[Dave Goel]{Dave Goel}
 \subjclass[2020]{Primary 90C33, 90C20, 91A10; Secondary 68Q17, 68Q25, 90C05}
 \keywords{affine variational inequalities, strongly polynomial algorithms, nonconvex quadratic programming, linear complementarity, bimatrix games, PPAD-completeness}
 
 \begin{document}
 
-\begin{abstract}
-We prove exact complexity dichotomies separating one from two negative eigenvalues across continuous equilibrium computation, nonconvex quadratic optimization, and unbounded complementarity over polyhedra. When the operator's symmetric part restricted to the polyhedron's affine direction space has at most one negative eigenvalue, deterministic strongly polynomial algorithms over arbitrary real inputs solve compact and unbounded affine variational inequalities (returning a solution or nonpositive recession direction), decide quadratic boundedness and compute exact relative local minimizers with certified optimality radii (separating local minimization from NP-hard global minimization), jointly solve total $P$-matrix and strictly copositive complementarity, and compute exact equilibria of rank-one bilinear games, one-positive-eigenvalue symmetric games, and scalar-feedback variational inequalities. At two negative eigenvalues, matching sharp barriers hold: PPAD-completeness for sparsity-two bimatrix games, sparsity-four symmetric games and unit-cube variational inequalities, and entrywise-positive complementarity; NP-hardness to approximate any local minimizer within distance $< 1/2$; and coNP-completeness of deciding boundedness below.
-\end{abstract}
-
 \maketitle
+
+\begin{center}
+\vspace{-1.2\baselineskip}
+\footnotesize First version: December 13, 2026.\footnotemark\quad This version: December 17, 2026.
+\end{center}
+\footnotetext{First published on Zenodo on 2026-12-14 at 03:41 UTC (\url{https://doi.org/10.5281/zenodo.25175115}).}
+
+\begin{abstract}
+We prove exact complexity dichotomies separating one from two negative eigenvalues across continuous equilibrium computation, nonconvex quadratic optimization, and unbounded complementarity over polyhedra. When the operator's symmetric part restricted to the polyhedron's affine direction space has at most one negative eigenvalue, deterministic strongly polynomial algorithms over arbitrary real inputs solve compact and unbounded affine variational inequalities (returning a solution or nonpositive recession direction), decide quadratic boundedness and compute exact relative local minimizers with certified optimality radii (separating local minimization from NP-hard global minimization), jointly solve total $P$-matrix and strictly copositive complementarity, and compute exact equilibria of rank-one bilinear games, one-positive-eigenvalue symmetric games, and scalar-feedback variational inequalities. At two negative eigenvalues, matching sharp barriers hold: PPAD-completeness for sparsity-two bimatrix games, sparsity-four symmetric games and unit-cube variational inequalities, and entrywise-positive complementarity; NP-hardness to approximate any local minimizer within distance $< 1/2$; and coNP-completeness of deciding boundedness below. Several steps of the proofs are verified in Lean.\footnotemark
+\end{abstract}
+\footnotetext{Core matrix-reduction and supporting algebraic steps of this paper are formalized in Lean~4 using zero custom axioms, checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; Lean source: \url{https://github.com/david44hello/paper_one-negative-eigenvalue-strongly-polynomial-equilibria/tree/v2.01/lean} (Details: the compared theorem covers the matrix reduction in the proof of Theorem~1.6---the explicit diagonal shift of a symmetric integer matrix, the cube and simplex constructions preserving the negative index including index two, and decoding boundedness below on the nonnegative orthant from any point within distance $\delta<1/2$ of a local minimizer; the same library also proves twelve supporting steps, including Proposition~2.1, Lemma~2.2, and the game, complementarity, and lifting reductions in the proofs of Theorems~1.1--1.5; the complexity classifications, hardness sources, bit-complexity accounting, and strongly polynomial algorithms remain outside the formalization.)}
 
 
 \section{Introduction and Main Results}\label{sec:intro}
@@ -1306,7 +1313,7 @@ Theorem~\ref{thm:nphard}(1) proves NP-hardness of approximating any local minimi
 Because the outside-sign scalar search of Section~\ref{sec:outside-sign} exploits one-dimensional outside-sign bracketing of the scalar residual and convexity of the frozen solution set alongside two-level parametric simulation of~\cite{OAI26}, it breaks immediately at two negative directions, where Theorem~\ref{thm:ppad} rules out polynomial-time algorithms under standard complexity assumptions. Are there natural geometric or combinatorial restrictions at $\nu_- = 2$---for instance, bounded face lattice complexity, sparse constraint-interaction treewidth, or strictly monotone couplings between the two negative eigendirections---where strongly polynomial algorithms over $\mathbb{R}$ still exist?
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, steered by the author, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result and claim in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
 
 {\raggedright\raggedbottom
 \begin{thebibliography}{17}
