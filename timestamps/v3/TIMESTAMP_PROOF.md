@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-20 05:25:56 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `751a8952dd517b66d1ac2da343dfef4818be964105bc07130ff2a707f8a57161`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-20 05:25:49 UTC** (signed by DigiCert, serial `0x6BF97DD5A10102B06747D60EFB81B0BB`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-20 05:25 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #980881 at 2026-12-20 05:29:26 UTC** (block hash `0000000000000000000106dbfc4b07a1933c84567912af28c8b1df6ad1cd040e`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -20,8 +20,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `751a8952dd517b66d1ac2da343dfef4818be964105bc07130ff2a707f8a57161`) at **`2026-12-20 05:25:49 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `one_negative_eigenvalue_strongly_polynomial_equilibria_v3.pdf.tsr` certifies `one_negative_eigenvalue_strongly_polynomial_equilibria_v3.pdf` (SHA-256 `0aa3b5369a8f8a40f9e8f4672acdd0b2753a3daf8dcfbe08ad7dd19c3f0554cc`) at **`2026-12-20 05:25:49 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `751a8952dd517b66d1ac2da343dfef4818be964105bc07130ff2a707f8a57161`) — **Pending Bitcoin confirmation — submitted 2026-12-20 05:25 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `one_negative_eigenvalue_strongly_polynomial_equilibria_v3.pdf.ots` certifies `one_negative_eigenvalue_strongly_polynomial_equilibria_v3.pdf` (SHA-256 `0aa3b5369a8f8a40f9e8f4672acdd0b2753a3daf8dcfbe08ad7dd19c3f0554cc`) — **Pending Bitcoin confirmation — submitted 2026-12-20 05:25 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `751a8952dd517b66d1ac2da343dfef4818be964105bc07130ff2a707f8a57161`) — **Confirmed in Bitcoin block #980881 at `2026-12-20 05:29:26 UTC`** (block `0000000000000000000106dbfc4b07a1933c84567912af28c8b1df6ad1cd040e`).
+- **OpenTimestamps (`.ots`):** `one_negative_eigenvalue_strongly_polynomial_equilibria_v3.pdf.ots` certifies `one_negative_eigenvalue_strongly_polynomial_equilibria_v3.pdf` (SHA-256 `0aa3b5369a8f8a40f9e8f4672acdd0b2753a3daf8dcfbe08ad7dd19c3f0554cc`) — **Confirmed in Bitcoin block #980881 at `2026-12-20 05:29:26 UTC`** (block `0000000000000000000106dbfc4b07a1933c84567912af28c8b1df6ad1cd040e`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25439516
