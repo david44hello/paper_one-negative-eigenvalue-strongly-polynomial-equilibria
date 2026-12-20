@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this manuscript, please cite it as below."
 type: article
 title: "One Negative Eigenvalue Yields Strongly Polynomial Equilibrium Computation, While Two Are PPAD-Complete"
-version: "2"
-date-released: "2026-12-17"
+version: "3"
+date-released: "2026-12-19"
 doi: "10.5281/zenodo.25175114"
 url: "https://github.com/david44hello/paper_one-negative-eigenvalue-strongly-polynomial-equilibria"
 authors:
